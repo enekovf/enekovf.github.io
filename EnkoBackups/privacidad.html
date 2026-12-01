@@ -11,18 +11,18 @@
 <a class="back" href="index.html">← Enko Backups</a>
 <header><h1>Política de privacidad de Enko Backups</h1><p class="updated">Última actualización: <time datetime="2026-12-01">1 de diciembre de 2026</time></p></header>
 <p>Describe el tratamiento de información en las extensiones de Chrome Enko Backups, actualmente Enko Todoist Backup.</p>
-<div class="summary"><p>Los datos van directamente de tu navegador a tu equipo y, si lo activas, a tu propio Google Drive. El desarrollador no tiene servidores que los reciban ni acceso a ellos.</p></div>
+<div class="summary"><p>Los datos van directamente de tu navegador a tu propio Google Drive. El desarrollador no tiene servidores que los reciban ni acceso a ellos.</p></div>
 <section><h2>1. Datos que utiliza la extensión</h2>
-<p>Con el token de la API de Todoist que tú introduces, la extensión descarga de Todoist los datos de tu cuenta (perfil y ajustes, proyectos, tareas, secciones, etiquetas, filtros, recordatorios, comentarios y archivos adjuntos) para crear la copia. Solo se comunica con Todoist, con los servidores donde Todoist aloja los adjuntos y, si lo activas, con Google.</p>
+<p>Con el token de la API de Todoist que tú introduces, la extensión descarga de Todoist los datos de tu cuenta (perfil y ajustes, proyectos, tareas, secciones, etiquetas, filtros, recordatorios, comentarios y archivos adjuntos) para crear la copia. Solo se comunica con Todoist, con los servidores donde Todoist aloja los adjuntos y con Google.</p>
 <p>El token de Todoist, tus preferencias y el resultado de la última copia se guardan en el almacenamiento local de la extensión. <strong>El token se guarda sin cifrar.</strong> El token no se incluye en la copia.</p></section>
 <section><h2>2. Dónde se guardan las copias</h2>
-<p>Cada copia es un archivo ZIP en tu carpeta de descargas. <strong>La extensión no lo cifra</strong>: quien pueda acceder a ese archivo puede leer su contenido.</p></section>
-<section><h2>3. Google Drive (opcional)</h2>
-<p>Solo se usa si pulsas «Conectar». La autorización la gestionan Google y Chrome; la extensión no recibe tu contraseña. Se solicita únicamente el permiso <code>https://www.googleapis.com/auth/drive.file</code>, que permite gestionar los archivos creados por la propia aplicación y no da acceso al resto de tu Drive.</p>
-<p>La extensión crea la carpeta <strong>Enko Chrome Extensions</strong>, con una subcarpeta por extensión, busca esas carpetas y sube a ellas los ZIP. El token de acceso a Google lo gestiona Chrome y se usa solo para esto.</p>
+<p>Cada copia es un archivo ZIP en tu Google Drive. <strong>La extensión no lo cifra</strong>: quien pueda acceder a ese archivo puede leer su contenido.</p></section>
+<section><h2>3. Google Drive</h2>
+<p>Se usa cuando pulsas «Conectar», necesario para hacer copias. La autorización la gestionan Google y Chrome; la extensión no recibe tu contraseña. Se solicita únicamente el permiso <code>https://www.googleapis.com/auth/drive.file</code>, que permite gestionar los archivos creados por la propia aplicación y no da acceso al resto de tu Drive.</p>
+<p>La extensión crea la carpeta <strong>Enko Chrome Extensions</strong>, con una subcarpeta por extensión, busca esas carpetas y sube a ellas los ZIP. Si fijas un límite de copias, lista las de esa carpeta y envía las más antiguas a la papelera. El token de acceso a Google lo gestiona Chrome y se usa solo para esto.</p>
 <p>La información recibida de las API de Google no se comparte, no se vende, no se usa para publicidad ni para entrenar modelos de IA. Su uso se ajusta a la <a href="https://developers.google.com/terms/api-services-user-data-policy">Política de datos de usuario de los servicios de API de Google</a>, incluidos los requisitos de <strong>uso limitado</strong>.</p></section>
 <section><h2>4. Conservación y borrado</h2>
-<p>Las copias permanecen en tu equipo y en tu Drive hasta que las borras; la extensión no elimina copias antiguas. Al pulsar «Desconectar» se revoca el acceso a Google; también puedes revocarlo desde las <a href="https://myaccount.google.com/connections">conexiones de tu cuenta de Google</a>. Al desinstalar la extensión se borran el token y las preferencias guardados en ella, pero no los ZIP.</p></section>
+<p>Las copias permanecen en tu Drive hasta que las borras o superan el límite que hayas fijado. Al pulsar «Desconectar» se revoca el acceso a Google; también puedes revocarlo desde las <a href="https://myaccount.google.com/connections">conexiones de tu cuenta de Google</a>. Al desinstalar la extensión se borran el token y las preferencias guardados en ella, pero no los ZIP.</p></section>
 <section><h2>5. Otros servicios</h2>
 <p>Todoist y Google tratan los datos según sus propias políticas. Esta web se sirve con GitHub Pages, sujeto a la <a href="https://docs.github.com/es/site-policy/privacy-policies/github-general-privacy-statement">política de privacidad de GitHub</a>, y no incluye formularios, analítica ni scripts de seguimiento.</p></section>
 <section><h2>6. Contacto y cambios</h2>
