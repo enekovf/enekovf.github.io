@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Política de privacidad — Enko Board</title>
+<meta name="description" content="Qué datos usa Enko Board, dónde se guardan y cómo funciona la sincronización opcional con Google Drive.">
+<link rel="canonical" href="https://enekovf.github.io/EnkoBoard/privacidad.html">
+<link rel="icon" type="image/png" href="icono-128.png"><link rel="stylesheet" href="styles.css">
+</head>
+<body><main>
+<a class="back" href="index.html">← Enko Board</a>
+<header><h1>Política de privacidad de Enko Board</h1><p class="updated">Última actualización: <time datetime="2026-12-09">9 de diciembre de 2026</time></p></header>
+<p>Describe el tratamiento de información en Enko Board, la aplicación de pizarra para Windows y Android.</p>
+<div class="summary"><p>Tus tableros se guardan en tu dispositivo y, si activas la sincronización, en tu propio Google Drive. El desarrollador no tiene servidores que los reciban ni acceso a ellos.</p></div>
+<section><h2>1. Datos que utiliza la aplicación</h2>
+<p>La aplicación guarda en el propio dispositivo el contenido de tus tableros (textos, formas, imágenes que añades, comentarios y notas), sus nombres y carpetas, miniaturas, el historial de versiones, tus plantillas y tus preferencias. <strong>Estos datos no se cifran</strong> dentro del dispositivo.</p>
+<p>Los archivos que tú decides crear (exportaciones PNG y PDF, tablas CSV y copias de seguridad <code>.enkoboard</code>) se guardan donde eliges en el PC, o en la carpeta <strong>Documentos/Enko Board</strong> en Android.</p></section>
+<section><h2>2. Google Drive (sincronización opcional)</h2>
+<p>Solo se usa si eliges «Sincronizar con Google Drive». El inicio de sesión lo gestiona Google: en Windows se hace en tu navegador y en Android con la cuenta de Google del teléfono. La aplicación nunca recibe tu contraseña. Se solicita únicamente el permiso <code>https://www.googleapis.com/auth/drive.file</code>, que permite gestionar los archivos creados por la propia aplicación y no da acceso al resto de tu Drive.</p>
+<p>La aplicación crea en tu Drive la carpeta <strong>Enko Board</strong>, que puedes mover o renombrar, y guarda en ella un archivo por tablero con su nombre, su carpeta, si está en la papelera, una miniatura y su contenido, imágenes incluidas. <strong>Estos archivos no se cifran</strong>: quien pueda acceder a ellos puede leer su contenido. Cada archivo incluye también un identificador aleatorio del dispositivo que lo escribió, que no contiene datos personales. La aplicación lista, lee, actualiza y borra esos archivos para mantener los tableros iguales en tus dispositivos, y consulta el correo de la cuenta conectada para mostrártelo en el menú.</p>
+<p>En Windows, el permiso de acceso a Google se guarda cifrado con la protección de datos de Windows, en la carpeta de datos de la aplicación. En Android lo gestiona Google Play services.</p>
+<p>La información recibida de las API de Google no se comparte, no se vende, no se usa para publicidad ni para entrenar modelos de IA. Su uso se ajusta a la <a href="https://developers.google.com/terms/api-services-user-data-policy">Política de datos de usuario de los servicios de API de Google</a>, incluidos los requisitos de <strong>uso limitado</strong>.</p></section>
+<section><h2>3. Conservación y borrado</h2>
+<p>Los tableros permanecen en tu dispositivo hasta que los borras; los que envías a la papelera se eliminan del todo a los 30 días. Los archivos de Drive permanecen hasta que los borras tú. Al desactivar la sincronización en Windows se revoca el acceso a Google; en cualquier caso puedes revocarlo desde las <a href="https://myaccount.google.com/connections">conexiones de tu cuenta de Google</a>. Desinstalar la aplicación borra los datos guardados en el dispositivo, pero no los archivos de Drive ni los que hayas exportado.</p></section>
+<section><h2>4. Otros servicios</h2>
+<p>Google trata los datos según su propia política. La aplicación no incluye publicidad, analítica ni seguimiento. Esta web se sirve con GitHub Pages, sujeto a la <a href="https://docs.github.com/es/site-policy/privacy-policies/github-general-privacy-statement">política de privacidad de GitHub</a>, y no incluye formularios, analítica ni scripts de seguimiento.</p></section>
+<section><h2>5. Contacto y cambios</h2>
+<p>Para consultas sobre privacidad, usa las <a href="https://github.com/enekovf/enekovf.github.io/issues">incidencias del proyecto en GitHub</a>. Son públicas: no incluyas datos personales. Esta página se actualizará si cambia el tratamiento descrito.</p></section>
+<footer>Enko Board · <a href="index.html">Información</a> · <a href="condiciones.html">Condiciones del servicio</a></footer>
+</main></body></html>
